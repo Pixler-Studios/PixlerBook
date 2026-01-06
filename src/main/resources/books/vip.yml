@@ -1,0 +1,31 @@
+# VIP Book - MiniBook by drygo.dev
+# This book requires special permission to open
+
+# Use MiniMessage for formatting: https://docs.advntr.dev/minimessage/format.html
+
+title: "<gradient:#FFD700:#FFA500><bold>⭐ VIP Guide ⭐</bold></gradient>"
+author: "<gradient:#F3A6FF:#E29EFF>drygo.dev</gradient>"
+
+premium: true
+permission: "minibook.book.vip"
+
+pages:
+  - |
+    <gradient:#FFD700:#FFA500><bold>━━━━━━━━━━━━━━━</bold></gradient>
+    <gradient:#FFD700:#FFA500><bold>VIP EXCLUSIVE</bold></gradient>
+    <gradient:#FFD700:#FFA500><bold>━━━━━━━━━━━━━━━</bold></gradient>
+    
+    <gold>Welcome to the VIP section!</gold>
+    
+    <gray>This guide contains exclusive information for premium members only.</gray>
+
+  - |
+    <gold><bold>═══ VIP Benefits ═══</bold></gold>
+    
+    <yellow>✓</yellow> <reset>Access to VIP zones
+    <yellow>✓</yellow> <reset>Exclusive commands
+    <yellow>✓</yellow> <reset>Priority support
+    <yellow>✓</yellow> <reset>Special kits
+    <yellow>✓</yellow> <reset>Custom pets
+    
+    <gradient:#FFD700:#FFA500>And much more!</gradient>

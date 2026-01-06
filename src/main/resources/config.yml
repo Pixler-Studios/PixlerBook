@@ -1,0 +1,16 @@
+
+#     /$$      /$$ /$$           /$$ /$$$$$$$                      /$$
+#    | $$$    /$$$|__/          |__/| $$__  $$                    | $$
+#    | $$$$  /$$$$ /$$ /$$$$$$$  /$$| $$  \ $$  /$$$$$$   /$$$$$$ | $$   /$$
+#    | $$ $$/$$ $$| $$| $$__  $$| $$| $$$$$$$  /$$__  $$ /$$__  $$| $$  /$$/
+#    | $$  $$$| $$| $$| $$  \ $$| $$| $$__  $$| $$  \ $$| $$  \ $$| $$$$$$/
+#    | $$\  $ | $$| $$| $$  | $$| $$| $$  \ $$| $$  | $$| $$  | $$| $$_  $$
+#    | $$ \/  | $$| $$| $$  | $$| $$| $$$$$$$/|  $$$$$$/|  $$$$$$/| $$ \  $$
+#    |__/     |__/|__/|__/  |__/|__/|_______/  \______/  \______/ |__/  \__/  by Drygo
+
+#   Github page: https://github.com/xDrygo/MiniBook - X: https://x.com/33drygo
+
+# Welcome to the configuration file of the plugin MiniBook. Here you can modify some plugin settings.
+settings:
+  debug: false # Currently useless
+  welcome_book: welcome # Book to open when a player joins. Set to "none" to disable opening a book on join

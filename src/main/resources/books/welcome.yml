@@ -1,0 +1,40 @@
+# Welcome Book - MiniBook by drygo.dev
+
+# Use MiniMessage for formatting: https://docs.advntr.dev/minimessage/format.html
+
+title: "<gradient:#FF4545:#FFE645:#7BFF59:#6161FF><bold>Welcome!</bold></gradient>"
+author: "<#FF4545><b>Server Staff</b></#FF4545>"
+
+premium: false
+permission: "minibook.book.welcome"
+
+pages:
+  - |
+    <gradient:#FF4545:#6161FF><bold>━━━━━━━━━━━━━━━</bold></gradient>
+    <b><gradient:#FF4545:#6161FF>Welcome</gradient></b>
+    <gradient:#FF4545:#6161FF><bold>━━━━━━━━━━━━━━━</bold></gradient>
+    
+    Thank you for joining our community!
+    
+    <#7BFF59><b>Rules:</b></#7BFF59>
+    <gray>• Be respectful
+    • No cheating
+    • No griefing
+    • Have fun!</gray>
+    
+    <gradient:#FFE645:#7BFF59>Commands:</gradient>
+    <aqua>/spawn /sethome /home</aqua>
+
+  - |
+    <rainbow><b>Join Our Community!</b></rainbow>
+    
+    <gold><b>💰 Economy:</b></gold>
+    <gray>Vote daily, sell items at /shop, complete quests!</gray>
+    
+    <green><b>🏠 Protection:</b></green>
+    <gray>Use /claim to protect your builds</gray>
+    
+    <blue><b>📞 Support:</b></blue>
+    <click:open_url:'https://discord.gg/myserver'><u><gradient:#5865F2:#7289DA>Join our Discord!</gradient></u></click>
+    
+    <gradient:#FF4545:#6161FF>Enjoy your stay!</gradient>

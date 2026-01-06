@@ -1,0 +1,40 @@
+name: MiniBook
+main: dev.drygo.MiniBook.MiniBook
+version: 1.0.0
+api-version: 1.20
+authors:
+  - Drygo
+description: "A useful plugin for creating custom server books, with a developer API."
+website: https://modrinth.com/plugin/minibook
+commands:
+  minibook:
+    aliases: [mk]
+    description: "MiniBook main command."
+permissions:
+  minibook.admin:
+    description: "Permission for bypassing all permissions."
+    default: false
+  minibook.reload:
+    description: "Permission for using reload command."
+    default: false
+  minibook.help:
+    description: "Permission for using help command."
+    default: false
+  minibook.info:
+    description: "Permission for using info command."
+    default: false
+  minibook.open:
+    description: "Permission for using open command."
+    default: false
+  minibook.list:
+    description: "Permission for using list command."
+    default: false
+  minibook.create:
+    description: "Permission for using create command."
+    default: false
+  minibook.delete:
+    description: "Permission for using delete command."
+    default: false
+  minibook.bypass_welcome:
+    description: "Permission for bypassing welcome book."
+    default: false

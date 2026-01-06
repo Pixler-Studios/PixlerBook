@@ -1,0 +1,59 @@
+prefix: "#FF4545&lM#FFE645&li#7BFF59&ln#6161FF&li&r&lBook &8»&r"
+commands:
+  reload:
+    error: "%prefix% #FF0000🚫 Failed on plugin reload."
+    success: "%prefix% #a0ff72✔ Plugin reloaded successfully"
+  help:
+    - " "
+    - " "
+    - "                        #FF4545&lM#FFE645&li#7BFF59&ln#6161FF&i&r&lBook &8» &r&fHelp"
+    - " "
+    - "                       #fff18d&lʙᴏᴏᴋ ᴄᴏᴍᴍᴀɴᴅꜱ"
+    - "&f  /ᴍᴋ ᴏᴘᴇɴ <ʙᴏᴏᴋ> [ᴘʟᴀʏᴇʀ/*] #707070- #ccccccOpens the selected book to the player(s) or itself."
+    - "&f  /ᴍᴋ ʟɪꜱᴛ #707070- #ccccccDisplays a list of all configured books."
+    - " "
+    - "                    #fff18d&lᴘʟᴜɢɪɴ ᴄᴏᴍᴍᴀɴᴅꜱ"
+    - "&f  /ᴍᴋ ʜᴇʟᴘ #707070» #ccccccShows this help message"
+    - "&f  /ᴍᴋ ʀᴇʟᴏᴀᴅ #707070» #ccccccReloads the plugin configuration"
+    - "&f  /ᴍᴋ ɪɴꜰᴏ #707070- #ccccccDisplays information about the plugin."
+    - " "
+    - " "
+    - " "
+  create:
+    insufficient_args: "%prefix% #FF0000🚫 Insufficient args. #ccccccUse &f/mk create <id> \"<title>\" \"<author>\""
+    already_exist: "%prefix% #FF0000🚫 Book '%book%' already exists."
+    success:
+      first: "%prefix% #a0ff72✔ Created book '%book%'"
+      second: "#ccccccFor editing your book, open #efefef&oplugins/MiniBook/books/%book%.yml"
+    failed: "%prefix% #FF0000🚫 Failed on creating book '%book%'"
+  delete:
+    success: "%prefix% #a0ff72✔ Deleted book '%book%'"
+  list:
+    no_books: "%prefix% #FF0000🚫 Can't find any books"
+    header: "#cccccc         &m----------  &r#FF4545&lM#FFE645&li#7BFF59&ln#6161FF&li&r&lBook #cccccc&m----------"
+    row: "<color:#efefef>  -</color> <color:#fffaab><book></color> <color:#eeeeee>(</color><title><color:#eeeeee>/</color><author><color:#eeeeee>)</color>" # MiniMessage only
+  open:
+    insufficient_args: "%prefix% #FF0000🚫 Insufficient args. #ccccccUse &f/mk open <book> [player/*]"
+    premium: "%prefix% #FF0000🚫 You need permission '%permission%' for open book '%book%'."
+    book_not_found: "%prefix% #FF0000🚫 Can't find book '%book%'"
+    failed: "%prefix% #FF0000🚫 Failed on opening book '%book%'"
+    only_players: "%prefix% #FF0000🚫 You need to specify a target when running in the console. &7Use &f/mk open <id> <target/*>"
+    target_not_found: "%prefix% #FF0000🚫 Can't find player '%target%'"
+    success:
+      self: "%prefix% #a0ff72✔ Opened '%book%'"
+      target: "%prefix% #a0ff72✔ Opened '%book%' to player '%target%'"
+      all: "%prefix% #a0ff72✔ Opened '%book%' to all online players."
+  give:
+    insufficient_args: "%prefix% #FF0000🚫 Insufficient args. #ccccccUse &f/mk give <book> [player/*]"
+    premium: "%prefix% #FF0000🚫 You need permission '%permission%' for give/get book '%book%'."
+    book_not_found: "%prefix% #FF0000🚫 Can't find book '%book%'"
+    failed: "%prefix% #FF0000🚫 Failed on opening book '%book%'"
+    only_players: "%prefix% #FF0000🚫 You need to specify a target when running in the console. &7Use &f/mk give <id> <target/*>"
+    target_not_found: "%prefix% #FF0000🚫 Can't find player '%target%'"
+    success:
+      self: "%prefix% #a0ff72✔ Received '%book%'"
+      target: "%prefix% #a0ff72✔ Given '%book%' to player '%target%'"
+      all: "%prefix% #a0ff72✔ Given '%book%' to all online players."
+error:
+  no_permission: "%prefix% #FF0000🚫 Don't have permission to use this command."
+  invalid_command: "%prefix% #FF0000🚫 Invalid command. #ccccccUse &f/mk help #ccccccto see the plugin commands."
