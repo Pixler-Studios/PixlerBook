@@ -2,10 +2,13 @@ package dev.drygo.MiniBook.Managers;
 
 import dev.drygo.MiniBook.MiniBook;
 import dev.drygo.MiniBook.Models.BookData;
+import me.clip.placeholderapi.PlaceholderAPI;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.MiniMessage;
+import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.configuration.file.YamlConfiguration;
+import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.BookMeta;
 import org.bukkit.permissions.Permission;
@@ -184,19 +187,28 @@ public class BookManager {
         }
     }
 
-    public static net.kyori.adventure.inventory.Book createBook(String bookId) {
+    public static net.kyori.adventure.inventory.Book createBook(String bookId, Player player) {
         BookData bookData = books.get(bookId);
 
         if (bookData == null) {
             return null;
         }
 
-        Component titleComponent = miniMessage.deserialize(bookData.title());
-        Component authorComponent = miniMessage.deserialize(bookData.author());
+        boolean usePlaceholders = Bukkit.getPluginManager().getPlugin("PlaceholderAPI") != null;
+
+        String parsedTitle = usePlaceholders ?
+                PlaceholderAPI.setPlaceholders(player, bookData.title()) : bookData.title();
+        Component titleComponent = miniMessage.deserialize(parsedTitle);
+
+        String parsedAuthor = usePlaceholders ?
+                PlaceholderAPI.setPlaceholders(player, bookData.author()) : bookData.author();
+        Component authorComponent = miniMessage.deserialize(parsedAuthor);
 
         List<Component> pageComponents = new ArrayList<>();
         for (String page : bookData.pages()) {
-            Component pageComponent = miniMessage.deserialize(page);
+            String parsedPage = usePlaceholders ?
+                    PlaceholderAPI.setPlaceholders(player, page) : page;
+            Component pageComponent = miniMessage.deserialize(parsedPage);
             pageComponents.add(pageComponent);
         }
 

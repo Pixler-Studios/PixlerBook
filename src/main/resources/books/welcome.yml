@@ -2,6 +2,9 @@
 
 # Use MiniMessage for formatting: https://docs.advntr.dev/minimessage/format.html
 
+# You can use placeholders from PlaceholderAPI in title, author or page content,
+# this placeholders will be parsed by the target of the book.
+
 title: "<gradient:#FF4545:#FFE645:#7BFF59:#6161FF><bold>Welcome!</bold></gradient>"
 author: "<#FF4545><b>Server Staff</b></#FF4545>"
 
