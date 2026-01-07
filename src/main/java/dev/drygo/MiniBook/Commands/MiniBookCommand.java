@@ -205,17 +205,17 @@ public class MiniBookCommand  implements CommandExecutor {
             }
         }
 
-        Book book = BookManager.createBook(bookId);
-        if (book == null) {
-            sender.sendMessage(ChatUtils.getMessage("commands.open.failed", null));
-            return;
-        }
-
         if (args.length > 2) {
             String targetName = args[2];
             boolean isAll = targetName.equalsIgnoreCase("*");
             if (isAll) {
                 for (Player o : Bukkit.getOnlinePlayers()) {
+
+                    Book book = BookManager.createBook(bookId, o);
+                    if (book == null) {
+                        sender.sendMessage(ChatUtils.getMessage("commands.open.failed", null));
+                        return;
+                    }
                     o.openBook(book);
                     sender.sendMessage(ChatUtils.getMessage("commands.open.success.all", null)
                             .replace("%book%", bookId));
@@ -228,6 +228,12 @@ public class MiniBookCommand  implements CommandExecutor {
                     );
                     return;
                 }
+
+                Book book = BookManager.createBook(bookId, t);
+                if (book == null) {
+                    sender.sendMessage(ChatUtils.getMessage("commands.open.failed", null));
+                    return;
+                }
                 sender.sendMessage(ChatUtils.getMessage("commands.open.success.target", null)
                         .replace("%target%", t.getName())
                         .replace("%book%", bookId));
@@ -236,6 +242,12 @@ public class MiniBookCommand  implements CommandExecutor {
         } else {
             if (!(sender instanceof Player p)) {
                 sender.sendMessage(ChatUtils.getMessage("commands.open.only_players", null));
+                return;
+            }
+
+            Book book = BookManager.createBook(bookId, p);
+            if (book == null) {
+                sender.sendMessage(ChatUtils.getMessage("commands.open.failed", null));
                 return;
             }
             p.openBook(book);

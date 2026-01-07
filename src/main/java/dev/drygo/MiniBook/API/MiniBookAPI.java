@@ -25,7 +25,7 @@ public class MiniBookAPI {
      * @return true if the book exists and was successfully opened, false if the book does not exist.
      */
     public static boolean openBook(String bookId, Player player) {
-        Book book = BookManager.createBook(bookId);
+        Book book = BookManager.createBook(bookId, player);
         if (book == null) {
             return false;
         }

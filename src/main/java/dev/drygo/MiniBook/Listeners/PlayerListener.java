@@ -38,7 +38,7 @@ public class PlayerListener implements Listener {
 
         if (havePermission(player, "minibook.bypass_welcome")) return;
 
-        Book book = BookManager.createBook(welcomeBook);
+        Book book = BookManager.createBook(welcomeBook, player);
 
         assert book != null;
         player.openBook(book);
