@@ -149,7 +149,7 @@ public class MiniBookCommand  implements CommandExecutor {
             return;
         }
 
-        if (args.length > 3) {
+        if (args.length > 2) {
             String targetName = args[2];
             boolean isAll = targetName.equalsIgnoreCase("*");
             if (isAll) {
@@ -211,7 +211,7 @@ public class MiniBookCommand  implements CommandExecutor {
             return;
         }
 
-        if (args.length > 3) {
+        if (args.length > 2) {
             String targetName = args[2];
             boolean isAll = targetName.equalsIgnoreCase("*");
             if (isAll) {
