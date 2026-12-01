@@ -1,14 +1,14 @@
-package dev.drygo.MiniBook;
+package nl.flowerdev.pixlerbook;
 
-import dev.drygo.MiniBook.Managers.BookManager;
-import dev.drygo.MiniBook.Managers.ConfigManager;
-import dev.drygo.MiniBook.Utils.ChatUtils;
-import dev.drygo.MiniBook.Utils.DebugUtils;
-import dev.drygo.MiniBook.Utils.LoadUtils;
-import dev.drygo.MiniBook.Utils.LogsUtils;
+import nl.flowerdev.pixlerbook.Managers.BookManager;
+import nl.flowerdev.pixlerbook.Managers.ConfigManager;
+import nl.flowerdev.pixlerbook.Utils.ChatUtils;
+import nl.flowerdev.pixlerbook.Utils.DebugUtils;
+import nl.flowerdev.pixlerbook.Utils.LoadUtils;
+import nl.flowerdev.pixlerbook.Utils.LogsUtils;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public class MiniBook extends JavaPlugin {
+public class PixlerBook extends JavaPlugin {
     public String prefix;
     public String version;
 
@@ -23,7 +23,9 @@ public class MiniBook extends JavaPlugin {
         BookManager.init(this);
         LogsUtils.init(this);
         LogsUtils.sendStartupMessage();
-        LogsUtils.sendUpdateMessage();
+
+
+        // LogsUtils.sendUpdateMessage(); - Calls ModrinthUpdateChecker.
     }
 
     @Override

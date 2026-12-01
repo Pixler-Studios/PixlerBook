@@ -1,17 +1,17 @@
-package dev.drygo.MiniBook.Managers;
+package nl.flowerdev.pixlerbook.Managers;
 
-import dev.drygo.MiniBook.MiniBook;
-import dev.drygo.MiniBook.Utils.ChatUtils;
+import nl.flowerdev.pixlerbook.PixlerBook;
+import nl.flowerdev.pixlerbook.Utils.ChatUtils;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.configuration.file.YamlConfiguration;
 
 import java.io.File;
 
 public class ConfigManager {
-    private static MiniBook plugin;
+    private static PixlerBook plugin;
     private static FileConfiguration messagesConfig;
 
-    public static void init(MiniBook plugin) {
+    public static void init(PixlerBook plugin) {
         ConfigManager.plugin = plugin;
     }
 

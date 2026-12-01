@@ -1,7 +1,7 @@
-package dev.drygo.MiniBook.API;
+package nl.flowerdev.pixlerbook.API;
 
-import dev.drygo.MiniBook.Managers.BookManager;
-import dev.drygo.MiniBook.Models.BookData;
+import nl.flowerdev.pixlerbook.Managers.BookManager;
+import nl.flowerdev.pixlerbook.Models.BookData;
 import net.kyori.adventure.inventory.Book;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
@@ -10,12 +10,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * MiniBookAPI
- *
- * Public API class for managing custom books in the MiniBook plugin.
+ * PixlerBookAPI
+ * Public API class for managing custom books in the PixlerBook plugin.
  * Allows creating, deleting, opening, and querying books in a simple and consistent way.
  */
-public class MiniBookAPI {
+public class PixlerBookAPI {
 
     /**
      * Opens a book for a player.

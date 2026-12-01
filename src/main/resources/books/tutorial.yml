@@ -1,4 +1,4 @@
-# Tutorial Book - MiniBook by drygo.dev
+# Tutorial Book - PixlerBook by FlowerDevelops
 
 # Use MiniMessage for formatting: https://docs.advntr.dev/minimessage/format.html
 
@@ -6,34 +6,34 @@
 # this placeholders will be parsed by the target of the book.
 
 title: "<bold><color:#FF4545>M</color><color:#FFE645>i</color><color:#7BFF59>n</color><color:#6161FF>i<reset><bold>Book</bold> Tutorial"
-author: "<gradient:#F3A6FF:#E29EFF>drygo.dev</gradient>"
+author: "<gradient:#F3A6FF:#E29EFF>FlowerDevelops</gradient>"
 
 premium: false
-permission: "minibook.book.tutorial"
+permission: "pixlerbook.book.tutorial"
 
 pages:
   - |
-    <bold><rainbow>MiniBook Tutorial</rainbow></bold>
+    <bold><rainbow>PixlerBook Tutorial</rainbow></bold>
     
     <color:#2f3030>Thank you for installing this plugin.</color>
     
     <bold><color:#FF4545>M</color><color:#FFE645>i</color><color:#7BFF59>n</color><color:#6161FF>i<reset><bold>Book</bold> allows you to create and manage custom books using configuration files using MiniMessage.
-    We also have a useful API; you can find more information on the wiki.
+    We also have a useful API; you can find more information on the wiki (coming soon).
 
   - |
     <bold><color:#264727>Quick Start</color></bold>
     
     <color:#417042>Commands:</color>
-    <color:#C4AC54>/mk <id></color> - Open a book
-    <color:#C4AC54>/mk create</color> - Create new book
-    <color:#C4AC54>/mk list</color> - List all books
-    <color:#C4AC54>/mk reload</color> - Reload configs
+    <color:#C4AC54>/pbk <id></color> - Open a book
+    <color:#C4AC54>/pbk create</color> - Create new book
+    <color:#C4AC54>/pbk list</color> - List all books
+    <color:#C4AC54>/pbk reload</color> - Reload configs
 
   - |
     <bold><color:#314a54>Creating Books</color></bold>
     
     <color:#3d697a>Books are stored in:</color>
-    <color:#4c5d63>plugins/MiniBook/books/</color>
+    <color:#4c5d63>plugins/PixlerBook/books/</color>
     
     Each book is a separate .yml file that you can edit with any text editor.
 
@@ -47,8 +47,4 @@ pages:
     <click:open_url:'https://docs.advntr.dev/minimessage'><u>URL Anchors</u></click>
 
   - |
-    <bold><color:#52325e>Need Help?</color></bold>
-    
-    <color:#6c467a>You can find more information in the <click:open_url:'https://wiki.drygo.dev/minibook'><bold>WIKI<bold></click>
-    
-    If you find any problem with the plugin, open a issue by clicking in the <color:#b06431>⚠️ Report Issue</color> Modrinth button!
+    If you find any problem with the plugin, open a issue by going to <click:open_url:'github.com/Pixler-Studios/PixlerBook/issues'>Github Issues</click> for the project!

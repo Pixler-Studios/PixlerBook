@@ -1,8 +1,8 @@
-package dev.drygo.MiniBook.Listeners;
+package nl.flowerdev.pixlerbook.Listeners;
 
-import dev.drygo.MiniBook.Managers.BookManager;
-import dev.drygo.MiniBook.MiniBook;
-import dev.drygo.MiniBook.Models.BookData;
+import nl.flowerdev.pixlerbook.Managers.BookManager;
+import nl.flowerdev.pixlerbook.PixlerBook;
+import nl.flowerdev.pixlerbook.Models.BookData;
 import net.kyori.adventure.inventory.Book;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
@@ -11,9 +11,9 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerJoinEvent;
 
 public class PlayerListener implements Listener {
-    private final MiniBook plugin;
+    private final PixlerBook plugin;
 
-    public PlayerListener(MiniBook plugin) {
+    public PlayerListener(PixlerBook plugin) {
         this.plugin = plugin;
     }
 
@@ -36,7 +36,7 @@ public class PlayerListener implements Listener {
             if (dontHavePermission(player, bookData.permission())) return;
         }
 
-        if (havePermission(player, "minibook.bypass_welcome")) return;
+        if (havePermission(player)) return;
 
         Book book = BookManager.createBook(welcomeBook, player);
 
@@ -46,10 +46,10 @@ public class PlayerListener implements Listener {
     }
 
     private boolean dontHavePermission(CommandSender sender, String perm) {
-        return !sender.hasPermission(perm) && !sender.hasPermission("minibook.admin") && !sender.isOp();
+        return !sender.hasPermission(perm) && !sender.hasPermission("pixlerbook.admin") && !sender.isOp();
     }
 
-    private boolean havePermission(CommandSender sender, String perm) {
-        return sender.hasPermission(perm) || sender.hasPermission("minibook.admin") || sender.isOp();
+    private boolean havePermission(CommandSender sender) {
+        return sender.hasPermission("pixlerbook.bypass_welcome") || sender.hasPermission("pixlerbook.admin") || sender.isOp();
     }
 }

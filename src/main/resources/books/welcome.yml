@@ -1,4 +1,4 @@
-# Welcome Book - MiniBook by drygo.dev
+# Welcome Book - PixlerBook by drygo.dev
 
 # Use MiniMessage for formatting: https://docs.advntr.dev/minimessage/format.html
 
@@ -9,7 +9,7 @@ title: "<gradient:#FF4545:#FFE645:#7BFF59:#6161FF><bold>Welcome!</bold></gradien
 author: "<#FF4545><b>Server Staff</b></#FF4545>"
 
 premium: false
-permission: "minibook.book.welcome"
+permission: "pixlerbook.book.welcome"
 
 pages:
   - |

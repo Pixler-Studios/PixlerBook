@@ -1,11 +1,11 @@
-package dev.drygo.MiniBook.Commands;
+package nl.flowerdev.pixlerbook.Commands;
 
-import dev.drygo.MiniBook.Managers.BookManager;
-import dev.drygo.MiniBook.Managers.ConfigManager;
-import dev.drygo.MiniBook.MiniBook;
-import dev.drygo.MiniBook.Models.BookData;
-import dev.drygo.MiniBook.Utils.ChatUtils;
-import dev.drygo.MiniBook.Utils.LoadUtils;
+import nl.flowerdev.pixlerbook.Managers.BookManager;
+import nl.flowerdev.pixlerbook.Managers.ConfigManager;
+import nl.flowerdev.pixlerbook.PixlerBook;
+import nl.flowerdev.pixlerbook.Models.BookData;
+import nl.flowerdev.pixlerbook.Utils.ChatUtils;
+import nl.flowerdev.pixlerbook.Utils.LoadUtils;
 import net.kyori.adventure.inventory.Book;
 import net.kyori.adventure.text.minimessage.tag.resolver.Placeholder;
 import org.bukkit.Bukkit;
@@ -18,11 +18,11 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 
-public class MiniBookCommand  implements CommandExecutor {
+public class PixlerBookCommand implements CommandExecutor {
 
-    private final MiniBook plugin;
+    private final PixlerBook plugin;
 
-    public MiniBookCommand(MiniBook plugin) {
+    public PixlerBookCommand(PixlerBook plugin) {
         this.plugin = plugin;
     }
 
@@ -31,7 +31,7 @@ public class MiniBookCommand  implements CommandExecutor {
         if (args.length > 0) {
             switch (args[0]) {
                 case "reload" -> {
-                    if (dontHavePermission(sender, "minibook.reload")) {
+                    if (dontHavePermission(sender, "pixlerbook.reload")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
@@ -39,7 +39,7 @@ public class MiniBookCommand  implements CommandExecutor {
                     return true;
                 }
                 case "help" -> {
-                    if (dontHavePermission(sender, "minibook.help")) {
+                    if (dontHavePermission(sender, "pixlerbook.help")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
@@ -52,7 +52,7 @@ public class MiniBookCommand  implements CommandExecutor {
                     return true;
                 }
                 case "info" -> {
-                    if (dontHavePermission(sender, "minibook.info")) {
+                    if (dontHavePermission(sender, "pixlerbook.info")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
@@ -60,7 +60,7 @@ public class MiniBookCommand  implements CommandExecutor {
                     return true;
                 }
                 case "create" -> {
-                    if (dontHavePermission(sender, "minibook.create")) {
+                    if (dontHavePermission(sender, "pixlerbook.create")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
@@ -68,7 +68,7 @@ public class MiniBookCommand  implements CommandExecutor {
                     return true;
                 }
                 case "delete" -> {
-                    if (dontHavePermission(sender, "minibook.delete")) {
+                    if (dontHavePermission(sender, "pixlerbook.delete")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
@@ -76,7 +76,7 @@ public class MiniBookCommand  implements CommandExecutor {
                     return true;
                 }
                 case "list" -> {
-                    if (dontHavePermission(sender, "minibook.list")) {
+                    if (dontHavePermission(sender, "pixlerbook.list")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
@@ -84,14 +84,14 @@ public class MiniBookCommand  implements CommandExecutor {
                     return true;
                 }
                 case "open" -> {
-                    if (dontHavePermission(sender, "minibook.open")) {
+                    if (dontHavePermission(sender, "pixlerbook.open")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
                     handleOpen(sender, args);
                 }
                 case "give" -> {
-                    if (dontHavePermission(sender, "minibook.give")) {
+                    if (dontHavePermission(sender, "pixlerbook.give")) {
                         sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
                         return true;
                     }
@@ -123,7 +123,7 @@ public class MiniBookCommand  implements CommandExecutor {
             return;
         }
         String bookId = args[1];
-        if (dontHavePermission(sender, "minibook.give")) {
+        if (dontHavePermission(sender, "pixlerbook.give")) {
             sender.sendMessage(ChatUtils.getMessage("error.no_permission", null));
             return;
         }
@@ -343,7 +343,7 @@ public class MiniBookCommand  implements CommandExecutor {
         sender.sendMessage(ChatUtils.formatColor("&8                             #FF4545&lM#FFE645&li#7BFF59&ln#6161FF&li&r&lBook &8» &r&fInfo"));
         sender.sendMessage(ChatUtils.formatColor("&7"));
         sender.sendMessage(ChatUtils.formatColor("#fff18d&l                           ᴍᴀᴅᴇ ʙʏ"));
-        sender.sendMessage(ChatUtils.formatColor("&f                   Drygo #707070» &7&o(@33drygo / drygo.dev)"));
+        sender.sendMessage(ChatUtils.formatColor("&f                               FlowerDevelops"));
         sender.sendMessage(ChatUtils.formatColor("&7"));
         sender.sendMessage(ChatUtils.formatColor("#fff18d&l                  ʀᴜɴɴɪɴɢ ᴘʟᴜɢɪɴ ᴠᴇʀꜱɪᴏɴ"));
         sender.sendMessage(ChatUtils.formatColor("&f                                    " + plugin.version));
@@ -352,15 +352,9 @@ public class MiniBookCommand  implements CommandExecutor {
         sender.sendMessage(ChatUtils.formatColor("&f            #7070701. #FFFAABAdded open, delete, list commands."));
         sender.sendMessage(ChatUtils.formatColor("&f            #7070702. #FFFAABAdded premium books."));
         sender.sendMessage(ChatUtils.formatColor("&f            #7070703. #FFFAABAdded support to minimessage."));
-        sender.sendMessage(ChatUtils.formatColor("&7"));
-        sender.sendMessage(ChatUtils.formatColor("#fff18d&l               ᴅʀʏɢᴏ'ꜱ ɴᴏᴛᴇ ᴏꜰ ᴛʜᴇ ᴠᴇʀꜱɪᴏɴ"));
-        sender.sendMessage(ChatUtils.formatColor("&f  #FFFAAB        This is a plugin I made for other project, and it"));
-        sender.sendMessage(ChatUtils.formatColor("&f  #FFFAAB           was fun,  if you enjoy this try the others!"));
-        sender.sendMessage(ChatUtils.formatColor("&7"));
-        sender.sendMessage(ChatUtils.formatColor("&7"));
     }
 
     private boolean dontHavePermission(CommandSender sender, String perm) {
-        return !sender.hasPermission(perm) && !sender.hasPermission("minibook.admin") && !sender.isOp();
+        return !sender.hasPermission(perm) && !sender.hasPermission("pixlerbook.admin") && !sender.isOp();
     }
 }

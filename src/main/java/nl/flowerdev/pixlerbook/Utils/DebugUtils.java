@@ -1,12 +1,12 @@
-package dev.drygo.MiniBook.Utils;
+package nl.flowerdev.pixlerbook.Utils;
 
-import dev.drygo.MiniBook.MiniBook;
+import nl.flowerdev.pixlerbook.PixlerBook;
 
 import java.util.HashMap;
 import java.util.Map;
 
 public class DebugUtils {
-    private static MiniBook plugin;
+    private static PixlerBook plugin;
     private static final Map<String, Long> lastDebugTimes = new HashMap<>();
     private static final long COOLDOWN_MILLIS = 250;
 
@@ -26,7 +26,7 @@ public class DebugUtils {
         return plugin.getConfig().getBoolean("settings.debug", false);
     }
 
-    public static void init(MiniBook plugin) {
+    public static void init(PixlerBook plugin) {
         DebugUtils.plugin = plugin;
     }
 }

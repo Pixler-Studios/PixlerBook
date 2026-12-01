@@ -1,7 +1,7 @@
-package dev.drygo.MiniBook.Utils;
+package nl.flowerdev.pixlerbook.Utils;
 
-import dev.drygo.MiniBook.Managers.ConfigManager;
-import dev.drygo.MiniBook.MiniBook;
+import nl.flowerdev.pixlerbook.Managers.ConfigManager;
+import nl.flowerdev.pixlerbook.PixlerBook;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.MiniMessage;
 import net.kyori.adventure.text.minimessage.tag.resolver.Placeholder;
@@ -13,10 +13,10 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 public class ChatUtils {
-    private static MiniBook plugin;
+    private static PixlerBook plugin;
     private static final MiniMessage MINI = MiniMessage.miniMessage();
 
-    public static void init(MiniBook plugin) {
+    public static void init(PixlerBook plugin) {
         ChatUtils.plugin = plugin;
     }
 

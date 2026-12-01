@@ -1,4 +1,4 @@
-package dev.drygo.MiniBook.UpdateChecker;
+package nl.flowerdev.pixlerbook.UpdateChecker;
 
 import org.json.simple.JSONArray;
 import org.json.simple.JSONObject;
@@ -9,7 +9,7 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 
-public class ModrinthUpdateChecker {
+public class ModrinthUpdateChecker { // Disabled temporarily.
     private static final String apiUrl = "https://api.modrinth.com/v2/project/7mtR5KZu/version";
 
     public static String isUpdateAvailable(String currentVersion) {

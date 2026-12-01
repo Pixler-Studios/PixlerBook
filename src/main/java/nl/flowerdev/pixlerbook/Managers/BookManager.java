@@ -1,7 +1,7 @@
-package dev.drygo.MiniBook.Managers;
+package nl.flowerdev.pixlerbook.Managers;
 
-import dev.drygo.MiniBook.MiniBook;
-import dev.drygo.MiniBook.Models.BookData;
+import nl.flowerdev.pixlerbook.PixlerBook;
+import nl.flowerdev.pixlerbook.Models.BookData;
 import me.clip.placeholderapi.PlaceholderAPI;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.MiniMessage;
@@ -22,12 +22,12 @@ import java.util.*;
 
 public class BookManager {
 
-    private static MiniBook plugin;
+    private static PixlerBook plugin;
     private static MiniMessage miniMessage;
     private static Map<String, BookData> books;
     private static File booksFolder;
 
-    public static void init(MiniBook plugin) {
+    public static void init(PixlerBook plugin) {
         BookManager.plugin = plugin;
         miniMessage = MiniMessage.miniMessage();
         books = new HashMap<>();
@@ -66,7 +66,7 @@ public class BookManager {
                 String author = config.getString("author", "Unknown");
                 List<String> pages = config.getStringList("pages");
                 boolean premium = config.getBoolean("premium", false);
-                String permission = config.getString("permission", "minibook.book." + bookId);
+                String permission = config.getString("permission", "pixlerbook.book." + bookId);
 
                 BookData bookData = new BookData(title, author, pages, premium, permission);
                 books.put(bookId, bookData);
@@ -129,10 +129,10 @@ public class BookManager {
         config.set("title", title);
         config.set("author", author);
         config.set("premium", false);
-        config.set("permission", "minibook.book." + bookId);
+        config.set("permission", "pixlerbook.book." + bookId);
         config.set("pages", List.of(
                 "<center><bold>" + title + "</bold>\n\n<gray>This is the first page.</gray>",
-                "<center>Second page</center>\n\nEdit this file in:\n<gold>plugins/MiniBook/books/" + bookId + ".yml</gold>"
+                "<center>Second page</center>\n\nEdit this file in:\n<gold>plugins/PixlerBook/books/" + bookId + ".yml</gold>"
         ));
 
         try {
@@ -165,7 +165,7 @@ public class BookManager {
         config.set("premium", premium);
 
         config.set("premium", Objects.requireNonNullElse(premium, false));
-        config.set("permission", Objects.requireNonNullElseGet(permission, () -> "minibook.book." + bookId));
+        config.set("permission", Objects.requireNonNullElseGet(permission, () -> "pixlerbok.book." + bookId));
 
         if (pages == null || pages.isEmpty()) {
             pages = List.of(

@@ -1,7 +1,7 @@
-![Header](https://assets.drygo.dev/uploads/modrinth/minibook/header.webp)
-# MiniBook 📘
+![Header](https://flowerdev.nl/assets/plugins/pixlerbook.png)
+# PixlerBook 📘
 
-**MiniBook** is a powerful and flexible custom book management plugin for Minecraft servers. It allows server administrators and developers to create, manage, and display fully customizable books with rich formatting, permissions, and premium support.
+**PixlerBook** is a powerful and flexible custom book management plugin for Minecraft servers. It allows server administrators and developers to create, manage, and display fully customizable books with rich formatting, permissions, and premium support.
 
 ### Key Features 💫
 
@@ -15,13 +15,12 @@
 
 ### Useful Links 🔗
 
-* [Modrinth Page](https://modrinth.com/plugin/MiniBook) – Download the latest releases, check supported Minecraft versions, and stay up to date with MiniBook updates.
-* [Wiki Documentation](https://wiki.drygo.dev/minibook) – Guides for commands, configuration files, permissions, and API usage.
+* [Github Page](https://github.com/Pixler-Studios/PixlerBook) – Download the latest releases, check supported Minecraft versions, and stay up to date with PixlerBook updates.
 
 ### Support ❓
 
-For technical issues, unexpected behavior, or feature suggestions, please submit an **Issue** on the [Issues page](https://github.com/xDrygo/MiniBook/issues). This helps keep feedback organized and ensures faster responses.
+For technical issues, unexpected behavior, or feature suggestions, please submit an **Issue** on the [Issues page](https://github.com/Pixler-Studios/PixlerBook/issues). This helps keep feedback organized and ensures faster responses.
 
 ---
 
-MiniBook is designed to provide a **clean, elegant, and powerful book system**, allowing Minecraft servers to deliver information, tutorials, rules, and premium content in a polished and interactive way.
+PixlerBook is designed to provide a **clean, elegant, and powerful book system**, allowing Minecraft servers to deliver information, tutorials, rules, and premium content in a polished and interactive way.

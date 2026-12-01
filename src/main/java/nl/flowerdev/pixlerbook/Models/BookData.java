@@ -1,4 +1,4 @@
-package dev.drygo.MiniBook.Models;
+package nl.flowerdev.pixlerbook.Models;
 
 import java.util.List;
 

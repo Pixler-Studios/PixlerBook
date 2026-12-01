@@ -1,4 +1,4 @@
-# VIP Book - MiniBook by drygo.dev
+# VIP Book - PixlerBook by drygo.dev
 # This book requires special permission to open
 
 # Use MiniMessage for formatting: https://docs.advntr.dev/minimessage/format.html
@@ -7,10 +7,10 @@
 # this placeholders will be parsed by the target of the book.
 
 title: "<gradient:#FFD700:#FFA500><bold>⭐ VIP Guide ⭐</bold></gradient>"
-author: "<gradient:#F3A6FF:#E29EFF>drygo.dev</gradient>"
+author: "<gradient:#F3A6FF:#E29EFF>FlowerDevelops</gradient>"
 
 premium: true
-permission: "minibook.book.vip"
+permission: "pixlerbook.book.vip"
 
 pages:
   - |
