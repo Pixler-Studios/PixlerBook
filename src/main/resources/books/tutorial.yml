@@ -16,8 +16,7 @@ pages:
     <bold><rainbow>PixlerBook Tutorial</rainbow></bold>
     
     <color:#2f3030>Thank you for installing this plugin.</color>
-    
-    <bold><color:#FF4545>M</color><color:#FFE645>i</color><color:#7BFF59>n</color><color:#6161FF>i<reset><bold>Book</bold> allows you to create and manage custom books using configuration files using MiniMessage.
+    <color:#ff0000>P<color:#e58d2a>i<color:#c9e22a>x<color:#44d666>l<color:#2f3ad7>e<color:#b16dd4>r<color:#ffffff><reset>Book allows you to create and manage custom books using configuration files using MiniMessage.
     We also have a useful API; you can find more information on the wiki (coming soon).
 
   - |
