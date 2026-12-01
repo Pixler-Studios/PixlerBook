@@ -23,4 +23,4 @@ For technical issues, unexpected behavior, or feature suggestions, please submit
 
 ---
 
-PixlerBook is designed to provide a **clean and simple book system**, allowing Minecraft servers to deliver information, tutorials, rules, and premium content in a polished and interactive way.
+PixlerBook is designed to provide a **clean and simple book system**, allowing Minecraft servers to deliver information, tutorials, rules, and premium content in a simple way.
