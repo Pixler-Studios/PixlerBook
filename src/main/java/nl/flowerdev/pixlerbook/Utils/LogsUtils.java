@@ -1,7 +1,7 @@
 package nl.flowerdev.pixlerbook.Utils;
 
 import nl.flowerdev.pixlerbook.PixlerBook;
-import nl.flowerdev.pixlerbook.UpdateChecker.ModrinthUpdateChecker;
+import nl.flowerdev.pixlerbook.UpdateChecker.GithubUpdateChecker;
 import org.bukkit.Bukkit;
 
 public class LogsUtils {
@@ -27,8 +27,7 @@ public class LogsUtils {
     }
 
     public static void sendUpdateMessage() {
-        // String latestVersion = ModrinthUpdateChecker.isUpdateAvailable(plugin.version);
-        String latestVersion = plugin.version;
+        String latestVersion = GithubUpdateChecker.isUpdateAvailable(plugin.version);
 
         if (!latestVersion.equals("false")) {
             Bukkit.getConsoleSender().sendMessage(ChatUtils.formatColor(" "));
@@ -36,7 +35,7 @@ public class LogsUtils {
             Bukkit.getConsoleSender().sendMessage(ChatUtils.formatColor("&cCurrent Version: &f" + plugin.version));
             Bukkit.getConsoleSender().sendMessage(ChatUtils.formatColor("&aLatest Version: &f" + latestVersion));
             Bukkit.getConsoleSender().sendMessage(ChatUtils.formatColor(" "));
-            Bukkit.getConsoleSender().sendMessage(ChatUtils.formatColor("&e&lYou can download it at: https://github.com/Pixler-Studios/PixlerBook/releases"));
+            Bukkit.getConsoleSender().sendMessage(ChatUtils.formatColor("&e&lYou can download it at: https://github.com/Pixler-Studios/PixlerBook/releases/latest"));
             Bukkit.getConsoleSender().sendMessage(ChatUtils.formatColor(" "));
         }
     }

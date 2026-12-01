@@ -23,9 +23,7 @@ public class PixlerBook extends JavaPlugin {
         BookManager.init(this);
         LogsUtils.init(this);
         LogsUtils.sendStartupMessage();
-
-
-        // LogsUtils.sendUpdateMessage(); - Calls ModrinthUpdateChecker.
+        LogsUtils.sendUpdateMessage();
     }
 
     @Override
