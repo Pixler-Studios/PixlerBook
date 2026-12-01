@@ -5,7 +5,7 @@
 # You can use placeholders from PlaceholderAPI in title, author or page content,
 # this placeholders will be parsed by the target of the book.
 
-title: "<bold><color:#FF4545>M</color><color:#FFE645>i</color><color:#7BFF59>n</color><color:#6161FF>i<reset><bold>Book</bold> Tutorial"
+title: "<bold><color:#ff0000>P<color:#e58d2a>i<color:#c9e22a>x<color:#44d666>l<color:#2f3ad7>e<color:#b16dd4>r<color:#ffffff></bold><reset>Book Tutorial"
 author: "<gradient:#F3A6FF:#E29EFF>FlowerDevelops</gradient>"
 
 premium: false
