@@ -5,13 +5,13 @@
 
 ### Features
 
-* **Custom Book Creation** – Create and manage multiple books with ease.
-* **Rich Formatting** – Use MiniMessage to add colors, gradients, click events, and more.
-* **Premium Books** – Restrict access to specific books using permissions.
-* **Per-Player Interaction** – Open or give books to individual players or all online players.
-* **Welcome Book Support** – Automatically open a book when players join the server.
-* **API Support** – Powerful static API to create, delete, and open books programmatically.
-* **User-Friendly Commands** – Simple and intuitive command system for fast management.
+* **Custom Book Creation** - Create and manage multiple books easily.
+* **Rich Formatting** - Use MiniMessage to add colors, gradients, click events, etc.
+* **Premium Books** - Restrict access to specific books using permissions.
+* **Per-Player Interaction** - Open or give books to individual- or all online players.
+* **Welcome Book Support** - Automatically open a book when players join the server.
+* **API Support** - Powerful static API to create, delete, and open books programmatically.
+* **User-Friendly Commands** - Simple and intuitive command system for fast creation, opening, etc.
 
 ### Useful Links
 
