@@ -1,5 +1,4 @@
-![Header](https://flowerdev.nl/assets/plugins/pixlerbook.png)
-# PixlerBook 📘
+# PixlerBook :blue_book:
 
 **PixlerBook** is a powerful and flexible custom book management plugin for Minecraft servers. It allows server administrators and developers to create, manage, and display fully customizable books with rich formatting, permissions, and premium support.
 
@@ -19,8 +18,8 @@
 
 ### Support
 
-For technical issues, unexpected behavior, or feature suggestions, please submit an **Issue** on the [Issues page](https://github.com/Pixler-Studios/PixlerBook/issues). This helps keep feedback organized and ensures faster responses.
+For technical issues, unexpected behavior, or feature suggestions, please submit an **Issue** on the [Issues page](<https://github.com/Pixler-Studios/PixlerBook/issues>). This helps keep feedback organized and ensures faster responses.
 
 ---
 
-PixlerBook is designed to provide a **clean and simple book system**, allowing Minecraft servers to deliver information, tutorials, rules, and premium content in a simple way.
+PixlerBook is designed to provide a **clean and simple book system**, allowing Minecraft servers to deliver information, tutorials, rules, etc. in a simple way.
