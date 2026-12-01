@@ -1,5 +1,5 @@
 ![Header](https://flowerdev.nl/assets/plugins/pixlerbook.png)
-# PixlerBook 📘
+# PixlerBook 
 
 **PixlerBook** is a powerful and flexible custom book management plugin for Minecraft servers. It allows server administrators and developers to create, manage, and display fully customizable books with rich formatting, permissions, and premium support.
 
