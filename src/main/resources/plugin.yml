@@ -1,6 +1,6 @@
 name: PixlerBook
 main: nl.flowerdev.pixlerbook.PixlerBook
-version: 1.0.3
+version: 1.0.4
 api-version: 26.3
 authors:
   - Drygo
