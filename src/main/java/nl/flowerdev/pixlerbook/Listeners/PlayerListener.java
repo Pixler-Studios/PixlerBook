@@ -36,8 +36,6 @@ public class PlayerListener implements Listener {
             if (dontHavePermission(player, bookData.permission())) return;
         }
 
-        if (havePermission(player)) return;
-
         Book book = BookManager.createBook(welcomeBook, player);
 
         assert book != null;
@@ -47,9 +45,5 @@ public class PlayerListener implements Listener {
 
     private boolean dontHavePermission(CommandSender sender, String perm) {
         return !sender.hasPermission(perm) && !sender.hasPermission("pixlerbook.admin") && !sender.isOp();
-    }
-
-    private boolean havePermission(CommandSender sender) {
-        return sender.hasPermission("pixlerbook.bypass_welcome") || sender.hasPermission("pixlerbook.admin") || sender.isOp();
     }
 }
