@@ -24,3 +24,6 @@ For technical issues, unexpected behavior, or feature suggestions, please submit
 ---
 
 PixlerBook is designed to provide a **clean and simple book system**, allowing Minecraft servers to deliver information, tutorials, rules, etc. in a simple way.
+
+### Credits
+This project is a hard fork of [MiniBook](https://github.com/33drygo/MiniBook), please check that out too.
